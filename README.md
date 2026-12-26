@@ -6,11 +6,11 @@
 
 [**Watch the official gameplay trailer — Portfolio Demo v1.0.0**](https://youtu.be/SwpTHT5MOjY)
 
-[Technical documentation](#technical-documentation) · [Developer portfolio](https://lnduongg.github.io/)
+[Gameplay evidence](#gameplay-evidence) · [Technical documentation](#technical-documentation) · [Case study](https://lnduongg.github.io/scrapace.html) · [Developer portfolio](https://lnduongg.github.io/)
 
 ## Project overview
 
-A solo Unity project by Luyen Ngoc Duong (KOUGA). The player pilots GS-04, an industrial salvage tug based at orbital station C5. Gravity tools pull and repel drifting debris, join it into cargo clusters, and split oversized assemblies. Recovered scrap funds contract quotas, ship upgrades and repairs. Between flights, the player can walk around C5, interact with its crew and discover optional signals.
+A solo Unity project by Luyen Ngoc Duong (KOUGA), developed with an AI-assisted workflow. The player pilots GS-04, an industrial salvage tug based at orbital station C5. Gravity tools pull and repel drifting debris, join it into cargo clusters, and split oversized assemblies. Recovered scrap funds contract quotas, ship upgrades and repairs. Between flights, the player can walk around C5, interact with its crew and discover optional signals.
 
 **Milestone:** Portfolio Demo v1.0.0 — Windows x64, finalized and tagged in the private source repository. On December 26, 2026, all 298 automated tests, both Windows builds, source integrity checks and Mono2x package validation passed. The extracted demo was manually tested successfully. This is a portfolio milestone, not a commercial release or a downloadable source repository.
 
@@ -38,9 +38,26 @@ flowchart LR
  F --> A
 ```
 
-![C5 station hangar and communications — development gameplay capture](media/c5.webp)
+## Gameplay evidence
 
-*C5 exploration in an earlier Development capture; the bottom diagnostics are not part of the Release HUD.*
+Short looping excerpts and still frames from the official **Portfolio Demo v1.0.0** trailer. They illustrate visible gameplay; the linked technical documents explain the implementation and constraints. Some excerpts retain the original trailer captions.
+
+<table>
+<tr>
+<td width="50%"><img src="media/gameplay/gravity-pull.gif" width="480" alt="GS-04 uses gravity pull to attract debris"><br><strong>Gravity pull</strong> — gather drifting scrap with continuous forces. <a href="docs/GRAVITY_SYSTEM.md">Implementation</a></td>
+<td width="50%"><img src="media/gameplay/cluster-split.gif" width="480" alt="Tutorial showing the cluster split mechanic"><br><strong>Cluster split</strong> — split a physical cargo assembly. <a href="docs/SCRAP_CLUSTER_SYSTEM.md">Implementation</a></td>
+</tr>
+<tr>
+<td width="50%"><img src="media/gameplay/scrap-recycling.gif" width="480" alt="Ship feeds scrap into the recycler"><br><strong>Recycler</strong> — turn collected scrap into recovery value. <a href="docs/CONTRACT_SYSTEM.md">Implementation</a></td>
+<td width="50%"><img src="media/gameplay/drone-threat.webp" width="480" alt="Hostile patrol drone near the player ship"><br><strong>Patrol encounter</strong> — autonomous hazards create pressure on a salvage run. <a href="docs/DRONE_AI.md">Implementation</a></td>
+</tr>
+<tr>
+<td width="50%"><img src="media/gameplay/workshop-upgrade.webp" width="480" alt="Workshop shows a level-one gravity pull upgrade"><br><strong>Workshop</strong> — spend recovered scrap on persistent ship upgrades. <a href="docs/SHIP_UPGRADE_SYSTEM.md">Implementation</a></td>
+<td width="50%"><img src="media/gameplay/station-interior.webp" width="480" alt="C5 workshop and crew quarters connected by a corridor"><br><strong>C5 interior</strong> — interact with crew between flights. <a href="docs/STATION_SYSTEM.md">Implementation</a></td>
+</tr>
+</table>
+
+[Watch the full trailer](https://youtu.be/SwpTHT5MOjY) or [view the case study with higher-quality MP4 clips](https://lnduongg.github.io/scrapace.html#gameplay).
 
 ## Engineering decisions
 
@@ -108,6 +125,7 @@ The portfolio milestone demonstrates a complete salvage loop, physics-heavy syst
 
 ## Repository scope
 
-This is a public technical showcase. Production code, source art, internal logs and player data remain in the private project. Screenshots are genuine earlier captures; the official trailer shows the Portfolio Demo. A public player download is not linked yet. Conceptual diagrams and code-like descriptions are explanatory, not source dumps.
+This is a public technical showcase. Production code, source art, internal logs and player data remain in the private project. The featured media are genuine excerpts from the Portfolio Demo trailer. Older development captures remain in the media folder for historical context. A public player download is not linked yet. Conceptual diagrams and code-like descriptions are explanatory, not source dumps.
 
 **Luyen Ngoc Duong — Unity Developer** · [Portfolio](https://lnduongg.github.io/) · [GitHub](https://github.com/lnduongg) · [Email](mailto:lnd270403@gmail.com)
+

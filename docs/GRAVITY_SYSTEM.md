@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![Gravity pull attracts loose scrap during a salvage flight. This clip illustrates continuous pull, not the separate charged-repel calculation.](../media/gameplay/gravity-pull.gif)
+
+*Official Portfolio Demo trailer excerpt. Gravity pull attracts loose scrap during a salvage flight. This clip illustrates continuous pull, not the separate charged-repel calculation.*
+
 ## Problem
 
 The player must manipulate irregular, moving cargo without directly teleporting it. Heavy clusters should feel heavier, but remain usable. Compound colliders must not multiply the applied force, and charge input must remain consistent with physics timing.
@@ -105,3 +111,4 @@ Local physics queries are simpler than maintaining a global cargo registry, but 
 Source: GravityPullController.cs (Attract, FixedUpdate), GravityRepelController.cs (Update, FixedUpdate, FireRepel, VisualShot), GravityShearController.cs and GravityToolTargeting.cs references. Validation targets are not verified test results.
 
 For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.
+

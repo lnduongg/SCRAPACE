@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![A tutorial excerpt demonstrates the visible split mechanic. The implementation below explains topology and conservation rules; these cannot be established from a clip alone.](../media/gameplay/cluster-split.gif)
+
+*Official Portfolio Demo trailer excerpt. A tutorial excerpt demonstrates the visible split mechanic. The implementation below explains topology and conservation rules; these cannot be established from a clip alone.*
+
 ## Problem
 
 Cargo must merge into larger physical assemblies while preserving fragment identity, value and mass. The player must also split cargo without destroying individual pieces. Recycler detection must work even when a large cluster's center lies outside the intake.
@@ -98,3 +104,4 @@ Compound cargo preserves individual geometry but increases collider and connecti
 Source: ScrapCluster.cs, GravityShearController.cs. The diagram is conceptual; the regression matrix is a proposed verification plan, not a passing test report.
 
 For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.
+

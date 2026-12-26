@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![A hostile patrol drone appears near the player ship. The still illustrates an encounter, not every patrol role or repel-resistance/stun rule.](../media/gameplay/drone-threat.webp)
+
+*Official Portfolio Demo trailer excerpt. A hostile patrol drone appears near the player ship. The still illustrates an encounter, not every patrol role or repel-resistance/stun rule.*
+
 ## Problem
 
 Patrols must roam a hazardous salvage field, react to player interference and avoid overwhelming the player. Repeated repel pulses should not permanently trivialize enemies. Navigation must respect the protected C5 station.
@@ -92,3 +98,4 @@ Local steering avoids a full navigation graph but can struggle in dense moving o
 ## Evidence
 
 Source: DroneAggro.cs (RepelResistance, DroneAggro, PursuitBudget, PatrolResponse), DroneRoaming.cs (Zone, CrossesShield, Course, Place, Pick). Role-specific ability details are intentionally not exhaustively described here. For executed suites and historical performance, see [Testing](TESTING.md) and [Performance](PERFORMANCE_RELEASE.md).
+

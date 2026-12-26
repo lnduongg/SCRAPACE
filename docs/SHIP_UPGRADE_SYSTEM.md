@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![The Workshop shows Gravity Pull upgraded to level one. Persistence and purchase validation are described below.](../media/gameplay/workshop-upgrade.webp)
+
+*Official Portfolio Demo trailer excerpt. The Workshop shows Gravity Pull upgraded to level one. Persistence and purchase validation are described below.*
+
 ## Problem
 
 Ship upgrades must create meaningful progression while competing with the contract quota for resources. Reloading a save or reapplying a loadout must not compound multipliers accidentally.
@@ -89,3 +95,4 @@ Balance should be evaluated against sector income and repair costs. Controller e
 CampaignEconomy.cs (UpgradeCost, TryBuyUpgrade, MaxHull, RepairCost, TryRepairHull, TryEmergencyPatch), UpgradeLoadout.cs, CampaignProgressStore.cs and gravity controller multiplier methods. No runtime test pass is claimed.
 
 For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.
+

@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![The cluster-split training step in the portfolio demo.](../media/gameplay/cluster-split.gif)
+
+*Official Portfolio Demo trailer excerpt. The cluster-split training step in the portfolio demo.*
+
 ## Problem
 
 A physics sandbox needs onboarding that teaches mechanics in context. Players can perform actions before the corresponding instruction appears; the tutorial must recognize that progress without skipping explanations or trapping the player.
@@ -115,3 +121,4 @@ Banking actions avoids deadlocks but can reduce the need to repeat a mechanic af
 ## Evidence
 
 TrainingFlight.cs, FirstRunTutorialFlow.cs, RunSessionController.cs, CampaignProgressStore.cs and C5StationBoarding.cs. See [Testing](TESTING.md) for executed aggregate results; no per-path manual guarantee is implied.
+

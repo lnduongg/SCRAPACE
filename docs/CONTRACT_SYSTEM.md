@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![Recovered scrap is delivered to the recycler, feeding the run economy. The clip does not measure exact-budget generation or settlement behavior.](../media/gameplay/scrap-recycling.gif)
+
+*Official Portfolio Demo trailer excerpt. Recovered scrap is delivered to the recycler, feeding the run economy. The clip does not measure exact-budget generation or settlement behavior.*
+
 ## Problem
 
 Salvage must support both immediate upgrades and long-term contract obligations. Randomized debris must provide a controlled economic opportunity without silently generating an impossible quota.
@@ -126,3 +132,4 @@ Exact spawn value guarantees opportunity, not successful collection. Random plac
 ## Evidence
 
 SectorProfile.cs, RunEconomy.cs, CampaignEconomy.cs, RunSessionController.cs and CampaignProgressStore.cs. The configuration and seed/placement rules are from the P4 implementation; see [Testing](TESTING.md) for aggregate executed results.
+

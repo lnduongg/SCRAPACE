@@ -2,6 +2,12 @@
 
 [Project overview](../README.md)
 
+## Gameplay evidence
+
+![Workshop, crew quarters and nearby NPCs in the released portfolio demo.](../media/gameplay/station-interior.webp)
+
+*Official Portfolio Demo trailer excerpt. Workshop, crew quarters and nearby NPCs in the released portfolio demo.*
+
 ## Problem
 
 The station must provide a readable safe hub without replacing established recycler and extraction gameplay. Interior departure and exterior flight need a coherent transition that does not consume physics inputs before control is returned.
@@ -86,3 +92,4 @@ Artwork-driven alignment is efficient but sensitive to replacement texture propo
 ## Evidence
 
 OrbitalDeck.cs, C5StationBoarding.cs, RunSessionController.cs, DroneRoaming.cs and DroneAggro.cs. Diagram is conceptual. See [Testing](TESTING.md) for P4 evidence.
+
