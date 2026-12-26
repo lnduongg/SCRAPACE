@@ -2,7 +2,9 @@
 
 **Physics-based sci-fi salvage roguelite · Unity 6 / C# / URP 2D**
 
-![SCRAPACE title screen — actual game capture](media/title.webp)
+[![Watch the SCRAPACE official gameplay trailer on YouTube](media/trailer-thumbnail.jpg)](https://youtu.be/SwpTHT5MOjY)
+
+[**Watch the official gameplay trailer — Portfolio Demo v1.0.0**](https://youtu.be/SwpTHT5MOjY)
 
 [Technical documentation](#technical-documentation) · [Developer portfolio](https://lnduongg.github.io/)
 
@@ -10,7 +12,7 @@
 
 A solo Unity project by Luyen Ngoc Duong (KOUGA). The player pilots GS-04, an industrial salvage tug based at orbital station C5. Gravity tools pull and repel drifting debris, join it into cargo clusters, and split oversized assemblies. Recovered scrap funds contract quotas, ship upgrades and repairs. Between flights, the player can walk around C5, interact with its crew and discover optional signals.
 
-**Milestone:** Portfolio Demo v1.0.0 — feature-frozen candidate, Windows x64. The owner completed gameplay review. On December 26, 2026, both Windows build flavors and 298 automated tests passed; a final source-clean packaging check is pending. This is not a commercial release or downloadable source repository.
+**Milestone:** Portfolio Demo v1.0.0 — Windows x64, finalized and tagged in the private source repository. On December 26, 2026, all 298 automated tests, both Windows builds, source integrity checks and Mono2x package validation passed. The extracted demo was manually tested successfully. This is a portfolio milestone, not a commercial release or a downloadable source repository.
 
 ## At a glance
 
@@ -95,8 +97,8 @@ Conceptual ownership diagram; implementation remains private.
 | EditMode | 279 passed / 279 |
 | PlayMode | 19 passed / 19 |
 | Windows Development / Release | Both succeeded |
-| Release build report total | ~276 MiB (not ZIP size) |
-| Final package | Pending clean-source re-verification |
+| Earlier P4 Release build report total | ~276 MiB (not ZIP size) |
+| Final package | Passed; extracted demo manually tested |
 
 Earlier P2 Development capture: 1920 × 1080, i5-11400H, RTX 3050 Laptop GPU, D3D12, vSync enabled. Weighted average across recorded flight windows was 138.8 FPS in the opening sector and 137.5 FPS in the sixth sector. Several isolated long frames occurred; no matched pre-optimization baseline or universal hardware guarantee is claimed. See [performance notes](docs/PERFORMANCE_RELEASE.md).
 
@@ -106,6 +108,6 @@ The portfolio milestone demonstrates a complete salvage loop, physics-heavy syst
 
 ## Repository scope
 
-This is a public technical showcase. Production code, source art, internal logs and player data remain in the private project. Screenshots are genuine earlier captures; newer Release gameplay screenshots and a public demo link are not yet available here. Conceptual diagrams and code-like descriptions are explanatory, not source dumps.
+This is a public technical showcase. Production code, source art, internal logs and player data remain in the private project. Screenshots are genuine earlier captures; the official trailer shows the Portfolio Demo. A public player download is not linked yet. Conceptual diagrams and code-like descriptions are explanatory, not source dumps.
 
 **Luyen Ngoc Duong — Unity Developer** · [Portfolio](https://lnduongg.github.io/) · [GitHub](https://github.com/lnduongg) · [Email](mailto:lnd270403@gmail.com)
