@@ -96,3 +96,5 @@ Compound cargo preserves individual geometry but increases collider and connecti
 ## Evidence
 
 Source: ScrapCluster.cs, GravityShearController.cs. The diagram is conceptual; the regression matrix is a proposed verification plan, not a passing test report.
+
+For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.

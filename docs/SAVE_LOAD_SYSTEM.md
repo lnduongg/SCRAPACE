@@ -124,3 +124,5 @@ These are regression targets derived from implementation, not a claim that every
 Source inspection: `CampaignProgressStore.cs`, `SaveSlotFiles.cs`, `CampaignEconomy.cs` and the `CampaignProgress` model in the private development project. Key methods: `SaveTransaction`, `TrySelectSlot`, `TryLoadFile`, `EnsureLegacyMigrated`, `TryCreate` and `TryCommit`.
 
 No proprietary implementation code or save data is distributed here.
+
+For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.

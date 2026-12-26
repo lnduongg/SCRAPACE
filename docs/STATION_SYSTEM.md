@@ -55,7 +55,15 @@ Holding Space for 0.35 seconds skips the sequence. The subsequent reveal uses un
 
 RunSessionController defines an extraction radius of 1.15 and a two-second hold. Extraction progress is normalized for presentation. Relay lock, charge and jump audio are loaded separately.
 
-The inspected revision includes extraction relay and fade work. A full interior arrival and docking cinematic is not claimed as complete.
+The portfolio demo includes a departure/arrival presentation linking exterior salvage and the walkable C5 interior. The owner reviewed this sequence during prior polish and reported the latest gameplay satisfactory; the final extracted package still needs a smoke launch.
+
+## Walkable C5 and spatial ambience
+
+C5 contains the hangar, communications, workshop, living quarters and connecting bridges. Walking, crew interactions and optional narrative clues are integrated with First Shift onboarding. The environment is drawn in painting space, so C5AmbientMix evaluates listener-to-emitter distance in those coordinates. A smooth falloff and room-dependent transmission keep nearby activity audible without bleeding across the entire station; stereo pan depends on horizontal offset.
+
+Worker timing is shared by rendering and audio. Welding and repair use the same action-cycle predicates as visual effects; the medical monitor has a 0.8-second heartbeat period (75 bpm) with silence between short beeps. Footfalls are credited from accumulated movement distance rather than frame count. The master-volume default is 6.25%, with a user-adjustable full range and one-time migration of prior settings.
+
+The WASD prompt appears near the player during onboarding, while interaction prompts are contextual. UI tutorial overlays block the underlying terminal's interaction and hover-sound feedback. These behaviors were polished in response to playtest feedback.
 
 ## Validation targets
 
@@ -69,12 +77,12 @@ The inspected revision includes extraction relay and fade work. A full interior 
 | Skip departure | Restore exact launch position |
 | Briefing during reveal | Physics remains paused |
 | Extraction | Hold and relay transition behave correctly |
-| Return to interior | Verify continuity and pending docking work |
+| Return to interior | Verify arrival continuity |
 
 ## Tradeoffs and improvements
 
-Artwork-driven alignment is efficient but sensitive to replacement texture proportions. Timeline-driven presentation is easy to tune but should be tested at low frame rates and during skip. Arrival continuity and shield collision behavior require further runtime evidence.
+Artwork-driven alignment is efficient but sensitive to replacement texture proportions. Timeline-driven presentation is easy to tune but should be tested at low frame rates and during skip. Shield collision behavior and scene transitions remain important regression targets.
 
 ## Evidence
 
-OrbitalDeck.cs, C5StationBoarding.cs, RunSessionController.cs, DroneRoaming.cs and DroneAggro.cs. Diagram is conceptual and does not imply completed docking animation.
+OrbitalDeck.cs, C5StationBoarding.cs, RunSessionController.cs, DroneRoaming.cs and DroneAggro.cs. Diagram is conceptual. See [Testing](TESTING.md) for P4 evidence.

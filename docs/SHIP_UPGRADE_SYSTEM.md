@@ -87,3 +87,5 @@ Balance should be evaluated against sector income and repair costs. Controller e
 ## Evidence
 
 CampaignEconomy.cs (UpgradeCost, TryBuyUpgrade, MaxHull, RepairCost, TryRepairHull, TryEmergencyPatch), UpgradeLoadout.cs, CampaignProgressStore.cs and gravity controller multiplier methods. No runtime test pass is claimed.
+
+For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.

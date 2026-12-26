@@ -8,7 +8,7 @@ The project uses NUnit EditMode tests for deterministic rules and Unity PlayMode
 
 ## Existing test coverage
 
-The following test fixtures exist in the inspected private source revision. Their presence and selected assertions were inspected; execution results were not collected for this showcase.
+The following test fixtures appear in the actual P4 test reports. The detailed examples explain selected rules; the aggregate result is recorded below.
 
 | Fixture | Coverage |
 | --- | --- |
@@ -83,8 +83,20 @@ Recommended profiler captures: representative flight, dense cargo merge and spli
 
 Record source revision, scene, sector, slot state, input sequence, expected result, actual result, logs and capture. Use isolated saves for destructive tests.
 
-## Current evidence status
+## Executed P4 QA — 2026-12-26
 
-Test source inspected; no fresh Unity Test Runner execution, benchmark, pass rate or FPS measurement is claimed. Full tutorial polish and interior docking continuity remain open QA items. Public screenshots and recordings will be added after capture.
+| Gate | Evidence |
+| --- | --- |
+| EditMode | 279/279 passed; zero failed/skipped |
+| PlayMode | 19/19 passed; zero failed/skipped |
+| Windows x64 Development (IL2CPP) | Succeeded; build report total 357,232,357 bytes |
+| Windows x64 Release (IL2CPP) | Succeeded; build report total 289,378,628 bytes |
+| Manual gameplay | Owner reported satisfactory |
+| Post-build clean source | Stopped on an empty icon-target YAML trailing-space change |
+| Final candidate ZIP/checksum | Not produced by that run |
 
-Source revision: b68442848a4daacb54587734417e8b57d7fc6ba4.
+The preflight source check passed and both Unity build processes exited successfully. The post-build source check intentionally prevented packaging when Unity reserialized the empty default icon target. A narrowly scoped source-hygiene fix was committed; a new run must verify the corrected candidate. This is not a claim that the final package has passed.
+
+The 19 PlayMode passes include the active cargo registry lifecycle, campaign map loading, First Shift checkpoint reload, backup recovery, lost active-save transaction blocking, default master-volume migration, modal tutorial/hover behavior, training payout isolation, preview isolation, baked collider without texture reads, seven window aspect-ratio cases, coach-target separation and lazy title construction.
+
+Evidence: owner-supplied NUnit XML and Windows build/footprint reports, run QA-15279-850, Windows Unity 6000.3.27f1 (December 26, 2026). Raw logs remain private. See [Performance and release engineering](PERFORMANCE_RELEASE.md) for separate earlier profiling evidence.

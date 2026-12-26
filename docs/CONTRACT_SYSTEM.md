@@ -63,6 +63,14 @@ for each shuffled tier:
 
 RunEconomy also provides a general denomination-based BuildExactSpawnPlan using dynamic programming. It builds a reachable-amount table and chooses only denominations leaving a reachable remainder. This helper is distinct from the sector-specific tier algorithm. Its reachability cost is O(budget × denomination count) time and O(budget) space, excluding the generated plan.
 
+## Reproducible variation (P4)
+
+RunLayoutSeed.ForRun combines campaign seed, contract, run and failed-contract count. Its low three bits encode one of eight gate sectors. Advancing the run increments the sector by three modulo eight, so five consecutive runs in one contract do not reuse a gate sector. Independent streams isolate wreck, patrol, scrap and art random choices.
+
+WreckLayout plans before scene creation. It reserves the station safety radius, edge margin and conservative circular envelopes of rotating obstacles, rejects insufficient inter-object spacing, and limits its placement search/retries. Invalid or unsatisfiable layouts fail explicitly rather than silently placing an obstacle in the shield. PatrolRoster draws regional role sets without consecutive repeats and avoids the older set within each block of three runs; Red Zone uses five to seven distinct roles, with reinforcement according to the profile.
+
+This varies positions and patrol composition. It does **not** imply six entirely unique environment art sets or mechanics.
+
 ## Reward calculation
 
 ClusterBonusPercent adds five percentage points per extra fragment, capped by configuration. ClusterBonus rounds the resulting reward away from zero at midpoint. A four-fragment cluster therefore earns 15% before the cap.
@@ -117,4 +125,4 @@ Exact spawn value guarantees opportunity, not successful collection. Random plac
 
 ## Evidence
 
-SectorProfile.cs, RunEconomy.cs, CampaignEconomy.cs, RunSessionController.cs and CampaignProgressStore.cs. Validation targets are not confirmed runtime results.
+SectorProfile.cs, RunEconomy.cs, CampaignEconomy.cs, RunSessionController.cs and CampaignProgressStore.cs. The configuration and seed/placement rules are from the P4 implementation; see [Testing](TESTING.md) for aggregate executed results.

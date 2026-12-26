@@ -12,7 +12,7 @@ SCRAPACE combines continuous physics, discrete cargo topology changes, autonomou
 flowchart TD
  Boot[AppBootstrap] --> Menu[MainMenu / C5]
  Menu --> Run[RunSessionController]
- Profile[SectorProfile] --> Run
+ Profile[SectorProfile / RunLayoutSeed / PatrolRoster] --> Run
  Input[GameInputReader] --> Ship[Ship and gravity tools]
  Ship --> Cargo[ScrapCluster]
  Cargo --> Recycler[RecyclerDepositZone]
@@ -106,4 +106,4 @@ MonoBehaviour composition fits Unity scene integration, while pure economy helpe
 
 ## Evidence and scope
 
-Based on source revision b68442848a4daacb54587734417e8b57d7fc6ba4, including AppBootstrap, run, economy, cargo, gravity and persistence components. This public showcase documents architecture without distributing the private implementation.
+The architecture is based on the inspected implementation, supplemented with P4 seeded layout, roster, tutorial and release QA updates. The diagram is not a full dependency graph; the implementation is private.

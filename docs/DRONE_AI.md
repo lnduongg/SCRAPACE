@@ -56,6 +56,10 @@ RepelResistance stores the last three hit timestamps per physical drone. Within 
 
 This is a bounded recent-history mechanism rather than permanent immunity. Swarm members share aggression intent, but each physical body tracks its own resistance.
 
+## Role roster and stun
+
+PatrolRoster chooses from the configured regional pool for each contract/run with a seeded draw. It avoids repeating the immediately preceding role set, and uses three distinct encounters per three-run block. Red Zone selects five to seven distinct roles, then reinforces the group with additional bodies. These are role sets rather than fixed patrol positions. The final training flow explicitly credits repel contact and applied stun as separate events, teaching the player to disengage instead of repeatedly fighting.
+
 ## Fleet coordination
 
 PatrolResponse.Step guards against processing the same physics timestamp twice. It observes the executed repel snapshot sequence and checks shot geometry and shielding before applying response.
@@ -87,4 +91,4 @@ Local steering avoids a full navigation graph but can struggle in dense moving o
 
 ## Evidence
 
-Source: DroneAggro.cs (RepelResistance, DroneAggro, PursuitBudget, PatrolResponse), DroneRoaming.cs (Zone, CrossesShield, Course, Place, Pick). Role-specific ability details require further inspection. No runtime performance claim is made.
+Source: DroneAggro.cs (RepelResistance, DroneAggro, PursuitBudget, PatrolResponse), DroneRoaming.cs (Zone, CrossesShield, Course, Place, Pick). Role-specific ability details are intentionally not exhaustively described here. For executed suites and historical performance, see [Testing](TESTING.md) and [Performance](PERFORMANCE_RELEASE.md).

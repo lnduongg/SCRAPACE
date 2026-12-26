@@ -103,3 +103,5 @@ Local physics queries are simpler than maintaining a global cargo registry, but 
 ## Evidence
 
 Source: GravityPullController.cs (Attract, FixedUpdate), GravityRepelController.cs (Update, FixedUpdate, FireRepel, VisualShot), GravityShearController.cs and GravityToolTargeting.cs references. Validation targets are not verified test results.
+
+For the Portfolio Demo v1.0.0 candidate's executed aggregate QA and known limits, see [Testing](TESTING.md). The technical examples above describe implementation decisions and regression targets, not individual pass claims.

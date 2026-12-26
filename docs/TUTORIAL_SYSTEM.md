@@ -29,8 +29,8 @@ flowchart TD
  F --> G[Pulse]
  G --> H[Cut]
  H --> I[Recycle]
- I --> J[Radar]
- J --> K[Avoid]
+ I --> J[Radar / defense training]
+ J --> K[Identify / evade / repel / stun / disengage]
  K --> L[Extract]
 ```
 
@@ -45,8 +45,7 @@ flowchart TD
 | Pulse | Released charge at least 50% |
 | Cut | Successful cut reported |
 | Recycle | Qualifying delivered-piece count |
-| Radar | Reach beacon |
-| Avoid | Reach home outside hazard zone |
+| Defense 08A–08E | Observe target pursuit, evade contact, land repel, observe stun and disengage to safety |
 | Extract | Session-level extraction integration |
 
 ## Early-action handling
@@ -73,11 +72,11 @@ The three-stage 04A/04B/04C sequence introduces joining, growing to four pieces 
 
 Recycle can reuse the qualifying deposit credit. This is an intentional consequence of the inspected state logic, not evidence of a second mandatory deposit.
 
-## Radar and avoidance
+## Radar and drone-defense training (P4)
 
-TrainingFlight.Guide computes a waypoint around the training drone. It checks the nearest point on the direct path to home and chooses an offset arc waypoint when clearance is insufficient. Near the drone it guides the pilot outward first.
+DefenseTraining has five event-driven steps: Identify, Evade, Repel, Stun and Disengage. The state accepts events from the actual training drone instead of treating an input press as success. Pursuit must be identified before evasion is credited; a repel hit or a stun credits the repel action, and a stun must actually be applied to credit stun. The final safe-state check unlocks extraction. Each step requires 2.5 seconds of reading time; early events are latched. This addresses playtest feedback that approaching a drone and avoiding a triangular hazard were not self-explanatory.
 
-Navigate advances Radar at the beacon, then tracks whether the pilot clips the hazard zone. Avoid advances to Extract only when the pilot is home and outside the zone.
+The original geometric Guide and Navigate helpers still exist for clearance/path logic and regression coverage; they are not the complete current defense-training flow.
 
 ## Separate first-run guide
 
@@ -104,15 +103,15 @@ RunSessionController.SetBriefing pauses physics while a briefing is open. Depart
 | Release weak pulse | No charge credit below threshold |
 | Invalid cut | No success credit |
 | Early successful cut | Credit retained |
-| Radar hazard entry | Avoid does not complete inside zone |
+| Defense | Exact target pursuit/evasion/repel/stun and safe disengagement credited |
 | Reuse deleted slot | Tutorial preferences reset |
 | Skip departure | No unintended physics input |
 | Extraction and return | Persistent completion and transition verified |
 
 ## Tradeoffs and pending QA
 
-Banking actions avoids deadlocks but can reduce the need to repeat a mechanic after its explanation. Reading delays balance responsiveness against comprehension. The full New Game-to-return sequence, text layout and interior arrival animation still require runtime QA.
+Banking actions avoids deadlocks but can reduce the need to repeat a mechanic after its explanation. Reading delays balance responsiveness against comprehension. The owner reported the polished flow satisfactory; P4 PlayMode includes First Shift checkpoint reload, modal overlay and terminal aspect-ratio checks. Final package launch still needs verification.
 
 ## Evidence
 
-TrainingFlight.cs, FirstRunTutorialFlow.cs, RunSessionController.cs, CampaignProgressStore.cs and C5StationBoarding.cs. This is source-derived documentation, not a claim that tutorial polish is complete.
+TrainingFlight.cs, FirstRunTutorialFlow.cs, RunSessionController.cs, CampaignProgressStore.cs and C5StationBoarding.cs. See [Testing](TESTING.md) for executed aggregate results; no per-path manual guarantee is implied.
