@@ -4,7 +4,7 @@
 
 [![Watch the SCRAPACE official gameplay trailer on YouTube](media/trailer-thumbnail.jpg)](https://youtu.be/SwpTHT5MOjY)
 
-[**Watch the official gameplay trailer — Portfolio Demo v1.0.0**](https://youtu.be/SwpTHT5MOjY)
+[**Download the free Windows demo on itch.io**](https://lnduongg.itch.io/scrapace) · [Watch the gameplay trailer](https://youtu.be/SwpTHT5MOjY)
 
 [Gameplay evidence](#gameplay-evidence) · [Technical documentation](#technical-documentation) · [Case study](https://lnduongg.github.io/scrapace.html) · [Developer portfolio](https://lnduongg.github.io/)
 
@@ -125,7 +125,7 @@ The portfolio milestone demonstrates a complete salvage loop, physics-heavy syst
 
 ## Repository scope
 
-This is a public technical showcase. Production code, source art, internal logs and player data remain in the private project. The featured media are genuine excerpts from the Portfolio Demo trailer. Older development captures remain in the media folder for historical context. A public player download is not linked yet. Conceptual diagrams and code-like descriptions are explanatory, not source dumps.
+This is a public technical showcase. Production code, source art, internal logs and player data remain in the private project. The featured media are genuine excerpts from the Portfolio Demo trailer. Older development captures remain in the media folder for historical context. The [playable Windows build](https://lnduongg.itch.io/scrapace) is hosted on itch.io. Conceptual diagrams and code-like descriptions are explanatory, not source dumps.
 
 **Luyen Ngoc Duong — Unity Developer** · [Portfolio](https://lnduongg.github.io/) · [GitHub](https://github.com/lnduongg) · [Email](mailto:lnd270403@gmail.com)
 
