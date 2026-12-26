@@ -89,13 +89,13 @@ Record source revision, scene, sector, slot state, input sequence, expected resu
 | --- | --- |
 | EditMode | 279/279 passed; zero failed/skipped |
 | PlayMode | 19/19 passed; zero failed/skipped |
-| Windows x64 Development (IL2CPP) | Succeeded; build report total 357,232,357 bytes |
-| Windows x64 Release (IL2CPP) | Succeeded; build report total 289,378,628 bytes |
+| Windows x64 Development | Succeeded; build report total 357,232,357 bytes |
+| Windows x64 Release | Succeeded; build report total 289,378,628 bytes |
 | Manual gameplay | Owner reported satisfactory |
-| Post-build clean source | Stopped on an empty icon-target YAML trailing-space change |
-| Final candidate ZIP/checksum | Not produced by that run |
+| Post-build clean source | Initially stopped on empty icon-target YAML whitespace; subsequent QA passed |
+| Final candidate ZIP/checksum | Pending; subsequent QA stopped on runtime layout validation |
 
-The preflight source check passed and both Unity build processes exited successfully. The post-build source check intentionally prevented packaging when Unity reserialized the empty default icon target. A narrowly scoped source-hygiene fix was committed; a new run must verify the corrected candidate. This is not a claim that the final package has passed.
+The preflight source check passed and both Unity build processes exited successfully. The post-build source check intentionally prevented packaging when Unity reserialized the empty default icon target. A narrowly scoped source-hygiene fix was committed. A subsequent run (QA-23107-9132) again passed all 298 tests and both builds, including the post-build source check. Packaging failed because the script assumed an IL2CPP-only runtime file. The build helper now records the actual configured backend, and packaging checks its corresponding runtime files. Final package verification remains pending.
 
 The 19 PlayMode passes include the active cargo registry lifecycle, campaign map loading, First Shift checkpoint reload, backup recovery, lost active-save transaction blocking, default master-volume migration, modal tutorial/hover behavior, training payout isolation, preview isolation, baked collider without texture reads, seven window aspect-ratio cases, coach-target separation and lazy title construction.
 

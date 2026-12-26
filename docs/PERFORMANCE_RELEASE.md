@@ -50,9 +50,9 @@ flowchart TD
  J --> K[Owner smoke launch and rights review]
 ```
 
-The pipeline builds Windows x64 with IL2CPP and retains separate build/asset footprint reports. It never packages the Development tools into the public runtime. The P4 QA run had 279 EditMode + 19 PlayMode passes and both builds succeeded. The Release build report total was 289,378,628 bytes (~276 MiB), not the size of the compressed archive.
+The pipeline builds Windows x64 using the configured Standalone scripting backend and retains separate build/asset footprint reports. It never packages the Development tools into the public runtime. The P4 QA run had 279 EditMode + 19 PlayMode passes and both builds succeeded. The Release build report total was 289,378,628 bytes (~276 MiB), not the size of the compressed archive.
 
-Unity reserialized one empty YAML value during that run, which intentionally blocked final packaging. The subsequent fix canonicalizes the exact known representation and restores only narrowly checked, unstaged generated noise. Other user edits stay intact. Final package verification and asset-license/credits approval remain separate gates.
+Unity reserialized one empty YAML value during that run, which intentionally blocked final packaging. The subsequent fix canonicalizes the exact known representation and restores only narrowly checked, unstaged generated noise. Other user edits stay intact. A subsequent QA run passed both source checks and all 298 tests, but packaging exposed an incorrect unconditional IL2CPP runtime requirement. The build report now records the actual backend and the packager validates backend-specific runtime entries before and after archive creation. Final package verification and asset-license/credits approval remain separate gates.
 
 ## Tradeoffs
 
